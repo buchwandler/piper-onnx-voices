@@ -1,11 +1,11 @@
 {
-  "catalog_sha256": "1c7874593b75d8c9f2a8b3a993da983fbdfb89da6ad584abc36af4004e66c2a4",
-  "catalog_url": "https://huggingface.co/rhasspy/piper-voices/resolve/b35e8d70c72a6e090b48d2886a80bce91d8a9593/voices.json?download=true",
+  "catalog_sha256": "440c819467cd03eb570f4917ad2098f328c5fcc14b23ca438f3104af4c6505da",
+  "catalog_url": "https://huggingface.co/rhasspy/piper-voices/resolve/8d2c956a41f53fda9e69322732b123196795ab29/voices.json?download=true",
   "provider": "huggingface",
   "repository": "rhasspy/piper-voices",
   "requested_revision": "main",
-  "revision": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+  "revision": "8d2c956a41f53fda9e69322732b123196795ab29",
   "schema": 1,
   "upstream_catalog_path": "voices.json",
-  "voice_count": 197
+  "voice_count": 201
 }
